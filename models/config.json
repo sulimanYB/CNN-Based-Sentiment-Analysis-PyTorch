@@ -1,0 +1,19 @@
+{
+    "vocab_size": 25143,
+    "embedding_dim": 100,
+    "num_filters": 64,
+    "kernel_size": 3,
+    "conv_padding": 1,
+    "dropout": 0.5,
+    "max_len": 215,
+    "lowercase": true,
+    "token_pattern": "\\b\\w+\\b",
+    "padding_idx": 0,
+    "unknown_idx": 1,
+    "padding_side": "right",
+    "truncation_side": "right",
+    "label_mapping": {
+        "0": "Negative",
+        "1": "Positive"
+    }
+}
